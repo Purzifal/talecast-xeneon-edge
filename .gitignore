@@ -1,0 +1,4 @@
+# Made by packing. These go in a release instead.
+*.icuewidget
+node_modules/
+widget/LICENSE.txt

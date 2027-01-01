@@ -1,0 +1,14 @@
+{
+  "author": "Talecast",
+  "id": "com.talecast.edge",
+  "name": "Talecast",
+  "description": "Shows and controls the book playing in Talecast on this PC, with its words as they are spoken. Use the XL size.",
+  "version": "0.1.8",
+  "preview_icon": "resources/icon.svg",
+  "min_framework_version": "1.0.0",
+  "min_app_version": "5.47",
+  "os": [{ "platform": "windows" }],
+  "supported_devices": [{ "type": "dashboard_lcd", "features": ["sensor-screen"] }],
+  "interactive": true,
+  "permissions": [{ "type": "url", "domain": "localhost", "port": 7890 }]
+}
